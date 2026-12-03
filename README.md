@@ -113,3 +113,9 @@ Desenvolvido por **Sophia Menezes**.
 ---
 
 *Projeto desenvolvido para fins acadêmicos e de aprendizado em desenvolvimento Java.*
+
+## 📊 Diagrama UML
+
+O diagrama abaixo apresenta a estrutura de classes do sistema LojaMusica, incluindo seus atributos, métodos, relacionamentos e heranças.
+
+![Diagrama UML LojaMusica](docs/LojaMusica.png)
